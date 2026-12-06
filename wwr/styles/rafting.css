@@ -56,6 +56,7 @@ article {
 
 .hero {
     position: relative;
+    width: 100%;
 }
 
 .hero img {
@@ -67,7 +68,7 @@ article {
 .hero h1 {
     position: absolute;
     top: 20px;
-    width: 100%;
+
     padding: 16px;
     text-align: center;
     opacity: 0.7;
@@ -297,4 +298,101 @@ button[type="submit"]:hover {
     margin-top: 8px;
     font-weight: bold;
     font-size: 0.9rem;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 24px 0;
+}
+
+.grid-card,
+.trips-card {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px;
+    background-color: #fff;
+}
+
+.grid-card img,
+.trips-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.cta-banner {
+    text-align: center;
+    padding: 24px;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--accent2-color);
+    border-radius: 6px;
+    margin: 24px 0;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+}
+
+.newsletter {
+    margin: 24px 0;
+    text-align: center;
+}
+
+.newsletter form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    align-items: end;
+    text-align: left;
+    margin: 12px;
+}
+
+.newsletter button {
+    grid-column: 2;
+}
+
+.newsletter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th,
+td {
+    border: .75px solid #cccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-family: var(--heading-font);
 }
